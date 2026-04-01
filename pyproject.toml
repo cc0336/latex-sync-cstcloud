@@ -1,0 +1,26 @@
+[build-system]
+requires = ["flit"]
+build-backend = "flit.buildapi"
+
+[tool.flit.metadata]
+module = "olsync"
+dist-name = "overleaf-sync-cstcloud"
+description-file = "README.md"
+author = "ChenCan"
+author-email = "chencan@cnic.cn"
+home-page = "https://gitservice.cstcloud.cn/ahbbcc/overleaf-sync-cstcloud"
+classifiers = ["License :: OSI Approved :: MIT License", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3"]
+requires-python = ">=3"
+requires = [
+    "requests == 2.*",
+    "beautifulsoup4 == 4.11.1",
+    "yaspin == 2.*",
+    "python-dateutil~=2.8.1",
+    "click == 8.*",
+    "socketIO-client == 0.5.7.2",
+    "PySide6 == 6.*"
+]
+keywords = "overleaf sync latex tex"
+
+[tool.flit.scripts]
+ols = "olsync.olsync:main"

@@ -1,0 +1,5 @@
+.vscode/
+.olauth
+.idea/
+*.log
+.DS_Store
